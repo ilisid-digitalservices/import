@@ -7,7 +7,7 @@ SaaS and digital product development.
 
 ## Portfolio
 
-[View selected work on Behance →](https://www.behance.net/chbilalasif)
+[View selected work on Behance →]
 
 ## Get in touch
 
